@@ -1,0 +1,6 @@
+{
+  "name": "Brijnivas CRM",
+  "description": "Premium small business CRM with customizable pipeline, separately managed Rent & Sale listings, automated follow-up tools, offline synchronization, and rich analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
